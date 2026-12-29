@@ -1,0 +1,4 @@
+-keep class hev.htproxy.TProxyService { *; }
+-keep class com.nicevpn.v2.vpn.** { *; }
+-dontwarn org.snakeyaml.engine.**
+-keep class org.snakeyaml.engine.** { *; }
