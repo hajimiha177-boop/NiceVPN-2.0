@@ -1,0 +1,17 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+!release/NiceVPN-2.0.apk
+*.ap_
+*.aab
+*.jks
+!app/nicevpn-release.jks
+keystore.properties
